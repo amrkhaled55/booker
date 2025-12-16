@@ -1,0 +1,97 @@
+body{
+    background-color: #F7ECDE;
+}
+h1{
+    font-size: 50px;
+      font-family: "Pacifico", cursive;
+      font-weight: 500;
+      position: relative;
+      margin-top: 50px;
+      isolation: isolate;
+          text-align: center;
+}
+h1::after{
+    content: "";
+    width: 265px;
+    height: 20px;
+    background-color: #FEC260;
+    position: absolute;
+    left: 50%;
+ bottom: 5px;
+    transform: translateX(-50%);
+    z-index: -1;
+    transition: 0.5s;
+}
+h1:hover::after{
+    height: 70%;
+   /* bottom: 10px; */
+}
+
+.site-name h2{
+    background-image: linear-gradient(to right,#3ca55c,#b5ac49);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+   font-size: 25px;
+         font-family: "Righteous", sans-serif;
+         font-weight: 500;
+position: relative;
+}
+.site-name h2::after{
+    content: "\f02e";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        margin-left: 5px;
+}
+.site-name h2::before{
+    content: "\f02e";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        left: 0;
+}
+.site-name .container{
+    border-width: 2px 0 2px 0;
+    border-style:dotted ;
+}
+.alert-message{
+    padding-block: 0;
+    margin-bottom: 0;
+    color: red;
+    border: 0;
+    margin-top: 5px;
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #787;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+.modal-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-cancel {
+  border: none;
+  color: red;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
